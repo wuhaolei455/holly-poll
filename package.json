@@ -1,6 +1,6 @@
 {
   "name": "holly-poll",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "holly-poll SDK",
   "license": "MIT",
   "author": "holly",
@@ -8,7 +8,9 @@
     "type": "git",
     "url": "https://github.com/hollywood/holly-poll"
   },
-  "files": ["dist"],
+  "files": [
+    "dist"
+  ],
   "main": "dist/index.cjs.js",
   "module": "dist/index.esm.js",
   "types": "dist/index.d.ts",
@@ -55,4 +57,3 @@
     "node": ">=16.0.0"
   }
 }
-
