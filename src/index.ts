@@ -1,1 +1,1 @@
-export * from './lib/index';
+export { sleep, HollyPoller, type PollerOptions } from './lib/index';
